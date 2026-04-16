@@ -46,7 +46,7 @@ page 50100 "Reverse Prod. Order Card"
                 {
                     ApplicationArea = All;
                     SubPageLink = "Header No." = FIELD("No.");
-                }
+                }//--
             }
         }
     }
